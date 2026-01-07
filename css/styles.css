@@ -34,10 +34,48 @@
 
 .btn-primary:hover {
   background: #7c00a2;
-  transition: ease-in 0.2s;
+  transition: ease-in 0.3s;
   transform: scale(1.1);
 }
 
+.game-container {
+  position: relative;
+  height: 100vh;
+  margin-top: 0;
+}
+
+.modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #000000cb;
+  height: 100%;
+  width: 100%;
+  z-index: 5;
+  backdrop-filter: blur(10px);
+  display: block;
+}
+
+.player-form-modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(45deg, #7c00a2, #02008f);
+  padding: 15px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  z-index: 6;
+}
+
+.player-form-modal .modal-header {
+  border-bottom: 2px solid #ffffff;
+}
+
+.player-form-modal .modal-body {
+  padding: 10px;
+}
 .player-card {
   color: #02008f;
   padding: 5px;

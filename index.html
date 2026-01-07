@@ -20,7 +20,7 @@
       </div>
     </header>
 
-    <div class="game-container my-5 container-fluid">
+    <div class="game-container container-fluid">
       <div class="row">
         <div class="col-3">
           <div class="card question-card">
@@ -70,31 +70,47 @@
         <div class="col-6">
           <div class="card player-card player-1">
             <div class="card-header text-center">
-              <h2 class="card-title player-1-name">Player 1</h2>
+              <h2 class="card-title player-1-name">Player Name</h2>
             </div>
             <div class="card-body text-center">
               <h3 class="card-text player-1-score">0</h3>
             </div>
           </div>
         </div>
-        <div class="col-6">
-          <div class="card player-card player-2">
-            <div class="card-header text-center">
-              <h2 class="card-title player-2-name">Player 2</h2>
-            </div>
-            <div class="card-body text-center">
-              <h3 class="card-text player-2-score">0</h3>
-            </div>
-          </div>
+      </div>
+
+      <div class="modal-overlay"></div>
+      <div class="player-form-modal">
+        <div class="modal-header">
+          <h2 class="modal-title">Please Select The Number Of Players</h2>
+        </div>
+        <div class="modal-body">
+          <form>
+            <input
+              type="number"
+              name="numPlayers"
+              id="numPlayers"
+              placeholder="Number of Players"
+              class="form-control mb-2"
+            />
+            <input
+              type="text"
+              name="playerName"
+              id="playerName"
+              class="form-control"
+              placeholder="Player Name"
+            />
+          </form>
         </div>
       </div>
     </div>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
     <script type="module" src="./js/script.js"></script>
   </body>
 </html>
